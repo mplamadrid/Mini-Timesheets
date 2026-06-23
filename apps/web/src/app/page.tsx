@@ -1,9 +1,5 @@
-import { APP_NAME } from '@mini-timesheets/shared';
+import { redirect } from 'next/navigation';
 
 export default function Home() {
-  return (
-    <main>
-      <h1>{APP_NAME}</h1>
-    </main>
-  );
+  redirect('/employees');
 }
